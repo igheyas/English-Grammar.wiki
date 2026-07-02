@@ -154,3 +154,11 @@ aaaaaaaaaaa
 <img width="1628" height="594" alt="image" src="https://github.com/user-attachments/assets/3bf47bd3-7a80-4b34-936c-ca3ec9c8c817" />
 <img width="1632" height="900" alt="image" src="https://github.com/user-attachments/assets/affc3238-b681-49c6-86d7-330fb914de7a" />
 <img width="1868" height="778" alt="image" src="https://github.com/user-attachments/assets/b457231b-d9e4-4692-86df-116c757cb640" />
+
+# Sentence Types
+<img width="1696" height="752" alt="image" src="https://github.com/user-attachments/assets/e5e90e5e-d3a5-48a3-b3b6-51eb9101e04d" />
+<img width="1776" height="1156" alt="image" src="https://github.com/user-attachments/assets/0768875b-16c7-4f1b-beda-4a0f51d1920a" />
+<img width="1744" height="622" alt="image" src="https://github.com/user-attachments/assets/f33adaa5-d143-4e24-a230-d94db0a48fba" />
+<img width="1132" height="1018" alt="image" src="https://github.com/user-attachments/assets/94d2b2d7-284e-4519-9189-2bca75109db3" />
+<img width="1122" height="388" alt="image" src="https://github.com/user-attachments/assets/c14b4df5-c1f0-465c-b688-c32dde327e11" />
+<img width="1732" height="742" alt="image" src="https://github.com/user-attachments/assets/b12e5057-bb2e-4b89-9dab-fc085c3315c1" />
